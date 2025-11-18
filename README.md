@@ -4,6 +4,8 @@
     Bu proje göze hitap eden estetik bir çok yönlü yemek siparişi web sitesi tasarımıdır. Zarif dizaynıyla dikkatleri çekmektedir.
 </p>
 
+![Image](https://github.com/user-attachments/assets/7fec1d68-752a-4919-9a4f-de835c9b05b4)
+
 <hr>
 
 <h2>Projenin Özellikleri </h2>
